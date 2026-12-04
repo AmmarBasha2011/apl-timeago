@@ -1,0 +1,20 @@
+{
+  "name": "timeago",
+  "package": "timeago",
+  "version": "1.0.0",
+  "title": "مكتبة timeago — مكتبة timeago للغة APL للغة APL",
+  "description": "مكتبة timeago للغة APL. كلمات عربية للغة APL تلف حزمة timeago.",
+  "entry": "timeago_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "timeago"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "timeago"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-timeago"
+}
