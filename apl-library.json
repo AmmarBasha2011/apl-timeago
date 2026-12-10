@@ -3,7 +3,7 @@
  "package": "timeago",
  "version": "1.0.0",
  "title": "مكتبة timeago للغة APL",
- "description": "مكتبة timeago للغة APL. كلمات عربية للغة APL تلف حزمة timeago.",
+ "description": "صياغة الفروق الزمنية بصيغة منذ كذا بأسماء عربية: اللغات والتحليل.",
  "entry": "timeago_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
